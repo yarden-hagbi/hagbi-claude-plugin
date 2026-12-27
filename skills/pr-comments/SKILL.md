@@ -1,10 +1,10 @@
 ---
-name: fix-pr
+name: pr-comments
 description: Work through the open comments on a pull request - give an honest opinion on each reviewer comment and fix what the user agrees to, and handle the user's own notes right away. Use when the user asks to go over, answer or fix PR comments or review feedback, on the current branch's PR or one they name.
 argument-hint: "[PR, reviewer's name, or nothing]"
 ---
 
-# Fix PR
+# PR comments
 
 Work through the open comments on a PR with the user.
 
