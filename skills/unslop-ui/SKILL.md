@@ -30,7 +30,7 @@ Rules against the defaults AI falls back on when nobody is checking. They come f
 - **Emoji are not icons.** Use the project's icon set.
 - **No fake live dots.** Show a status dot only on something that is live right now, driven by real state.
 - **Badges are for exceptions.** Mark the one delayed shipment, not every shipment that is on time.
-- **Use fewer font sizes.** Pick two or three for a screen and build the rest of the hierarchy with weight and color.
+- **Use fewer font sizes.** As few as the screen needs. Merge sizes that are nearly the same, such as 12, 13 and 14px, and build the rest of the hierarchy with weight and color.
 
 ## Layout and interaction
 
