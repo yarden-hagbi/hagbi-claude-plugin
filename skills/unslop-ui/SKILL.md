@@ -1,12 +1,12 @@
 ---
 name: unslop-ui
-description: 20 rules that keep a user interface from looking AI-generated, covering copy, decoration, layout and interaction. Use when building, restyling or reviewing any UI, such as a page, component, form, table or dashboard, or when the user asks to "unslop" a screen or says it looks like AI made it.
+description: Rules that keep a user interface from looking AI-generated, covering copy, decoration, layout and interaction. Use when building, restyling or reviewing any UI, such as a page, component, form, table or dashboard, or when the user asks to "unslop" a screen or says it looks like AI made it.
 argument-hint: "[screen, file or URL]"
 ---
 
 # Unslop UI
 
-Rules against the defaults AI falls back on when nobody is checking. They come from gokhan (@gkurttech)'s "How to unslop your UI", [part 1](https://x.com/gkurttech/status/2136014514784989589) and [part 2](https://x.com/gkurttech/status/2136422260567314558).
+Rules against the defaults AI falls back on when nobody is checking.
 
 ## How to use it
 
