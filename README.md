@@ -40,6 +40,7 @@ Work-related skills and third-party skills do not belong here.
 - `eli10`: explains a topic, link, file or piece of code as a visual page for a smart 10-year-old, with plain words, real examples and how it actually works.
 - `stack-preferences`: how I like to build software and what I usually use, one file per area. Claude works from it, and says when something else fits better.
 - `unslop-ui`: rules that keep a UI from looking AI-generated.
+- `pr-comments`: works through the open comments on a PR. It handles my own notes right away, then goes over the reviewers' comments with me one by one.
 
 ## Mods
 
