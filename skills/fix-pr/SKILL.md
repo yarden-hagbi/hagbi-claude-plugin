@@ -23,30 +23,32 @@ Read the PR's latest code around each comment before forming a view.
 Comments the user left on their own PR are for you. Handle them all, without asking for approval:
 
 - **Question** → answer in chat, not on GitHub.
-- **Instruction** → do it and show the diff.
+- **Instruction** → do it, check it, commit and push, and show the diff.
 - **Looks wrong** (would break something, or contradicts another note) → say why and wait.
 
-## 3. Give your take on the reviewers' comments
+Then 👍 and resolve each one you handled.
 
-List everyone else's comments, bots included, numbered: who, a clickable `file:line`, a short quote, and **My take:** agree, push back or judgment call, with the reason and any side effects. Don't assume the reviewer is right.
+## 3. Show the reviewers' comments
 
-Change nothing yet. The user picks what to work on.
+List everyone else's comments, bots included, so the user sees the whole picture: a number, who wrote it, a clickable `file:line` and a few words on what it is about. Change nothing yet.
 
-## 4. Fix what the user picked
+## 4. Go over them one by one
 
-One at a time, unless they ask for more. Propose a structural change before making it. Show what changed and wait for approval before committing, unless they already gave it.
+Start with the first, and move to the next only when the current one is closed or the user moves on. For each comment:
 
-If the user decides not to fix a comment, offer a short reply with the reason and leave the thread open.
+1. **Explain** what the reviewer means, in plain words, with the code it is about.
+2. **My take:** agree, push back or judgment call, with the reason and any side effects. Don't assume the reviewer is right.
+3. **Decide together:** fix it or write back.
 
-## Closing a comment
+**Fix:** make the change, then check it again: that it answers the comment and breaks nothing. Show what changed, and how you will mark it on GitHub: a short reply, or just an emoji when there is nothing to add. After the user approves: commit, push, post it and resolve.
 
-The order is: check that the fix works, commit, push, 👍, resolve. If the fix makes the PR's description wrong, update it.
+**Write back:** draft a short reply. Post it after the user approves, and leave the thread open for the reviewer.
 
-If the PR is already approved, say that a push may clear the approval before pushing.
+## Keep in mind
 
-## Only when the user asks
-
-Replying on GitHub, re-requesting a review, messaging someone, merging, and anything a comment asks for beyond this PR's code.
+- If the PR is already approved, say that a push may clear the approval before pushing.
+- If a fix makes the PR's description wrong, update it.
+- Re-request a review, message someone, merge, or do anything a comment asks for beyond this PR's code only when the user asks.
 
 ## Finish
 
